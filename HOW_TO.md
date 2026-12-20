@@ -195,7 +195,7 @@ tool allowlist; see [the assessment](docs/codex-backend.md).
 
 ## Directories
 
-73 directories in the shared `platforms/` catalog, including 15 proven in a real run and 8 you do
+75 directories in the shared `platforms/` catalog, including 15 proven in a real run and 9 you do
 yourself (founder-led launches, restricted automation, the MCP Registry and SourceForge). Five of them (marked
 *open source only*) list only open-source projects, and are proposed only for one. Seven (marked *MCP
 servers only*) list only MCP servers, and are proposed only for a product that is or ships one.
@@ -276,6 +276,7 @@ top-three rewards remain conditional. `ugc` and `sponsored` count as not followe
 | [StartupInspire](https://www.startupinspire.com/) | recipe | 3 | product-launch | password | yes | none | auto | unknown |
 | [The SaaS Harbor](https://thesaasharbor.com/) | not yet | 3 | software-tools | google | yes | optional | auto | nofollow |
 | [Tiny Startups](https://www.tinystartups.com/) | recipe | 3 | product-launch | google | yes | unknown | auto | unknown |
+| [TinyDebuts](https://tinydebuts.com/) | recipe | 3 | product-launch | github | yes | optional | manual | nofollow |
 | [TinyLaunch](https://www.tinylaunch.com/) | real run | 3 | product-launch | google | yes | optional | auto | unknown |
 | [ToolPilot](https://www.toolpilot.ai/) *(AI tools only)* | recipe | 3 | ai-tools | unknown | yes | required | auto | unknown |
 | [ToolDirs](https://tooldirs.com/) | real run | 3 | software-tools | google | yes | required | auto | unknown |

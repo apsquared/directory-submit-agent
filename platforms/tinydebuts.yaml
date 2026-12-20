@@ -1,0 +1,43 @@
+slug: tinydebuts
+name: TinyDebuts
+category: product-launch
+home_url: https://tinydebuts.com/
+submit_url: https://tinydebuts.com/account/submit
+domains:
+  - tinydebuts.com
+auth: github
+free_route: yes
+badge: optional
+mode: manual
+audience: Indie product launches and significant updates from solo developers and small teams, for discovery and maker feedback.
+# Conservative default until a Tranco rank is recorded.
+tier: 3
+link: nofollow
+queue_note: Free without a badge enters the manual review queue; no guaranteed review time is advertised. A verified 30-day badge is an optional faster path.
+eligibility:
+  - Submit a product you make or represent, in English, with a working product, public beta, download or usable demo and accurate pricing or access terms.
+  - Submit significant updates on the existing product page; update an existing submission for the same release. If an editorial listing already exists, claim it first.
+requires:
+  - strings.name
+  - strings.url
+  - strings.tagline
+  - strings.description
+  - strings.pricing_text
+  - choices.categories
+recipe: >-
+  - 2026-12-20: /account/submit requires sign-in. /account offers GitHub or email and password;
+  email sign-in requires a verified address. These sign-in methods are manual in this agent.
+  The submission form asks for Product URL, Product name (80 characters), Tagline (160),
+  Description (4000), Pricing and access (120), and one to three categories. A logo is optional,
+  via HTTPS image URL or JPG, PNG or WebP up to 5 MiB. X, LinkedIn and YouTube links are optional.
+  Choose "Free without a badge" and "Submit for review". A separate free badge route requires
+  keeping the badge on the canonical product website for 30 days; both free routes use nofollow.
+  Optional one-time paid placements are $9 for a dofollow link and $27 for a custom dofollow anchor
+  and 30 days of Featured. All placements remain subject to review. The public route and terms
+  were checked and form labels and limits are confirmed by the site maintainer; no test submission was made.
+observed_at: 2026-12-20
+sources:
+  - https://tinydebuts.com/
+  - https://tinydebuts.com/account
+  - https://tinydebuts.com/account/submit
+  - https://tinydebuts.com/terms

@@ -21,7 +21,7 @@ account or provider. **[Get started](#quick-start)** or [watch the explainer](ge
 - **Write your listing copy once.** Your chat agent drafts taglines, descriptions, categories,
   tags and a launch comment from your site, repo and answers. It prepares different lengths for
   different forms, so you review one copy bank instead of rewriting your pitch for every directory.
-- **Choose where to submit.** Start with a shortlist from 73 directory playbooks, filtered by
+- **Choose where to submit.** Start with a shortlist from 75 directory playbooks, filtered by
   your product's fit and requirements. Equally fitting directories prioritize known free dofollow
   opportunities. Badge requirements, long queues and conditional link offers are shown before you
   approve, so you can decide whether they're worth the effort.
@@ -97,7 +97,7 @@ the commands yourself.
 Directory Submit Agent is for listing your own product through directories' normal free routes.
 Founder-led launches such as Product Hunt and Show HN stay with you.
 
-## 73 directory playbooks
+## 75 directory playbooks
 
 The catalog includes SaaSHub, AlternativeTo, Uneed, TinyLaunch, Startup Fame, Peerlist Launchpad
 and more, with sign-in, free-route and badge instructions. It also covers directories specifically
